@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "courant"
-version = "0.1.2"
+version = "0.1.3"
 description = "Cozy reminders for developers to drink water, rest eyes, and stretch."
 readme = "README.md"
 license = { text = "MIT" }
