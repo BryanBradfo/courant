@@ -81,3 +81,15 @@ async def test_subscriber_count_tracks_lifecycle() -> None:
     assert bus.subscriber_count() == 1
     bus.unsubscribe(q2)
     assert bus.subscriber_count() == 0
+
+
+@pytest.mark.asyncio
+async def test_close_sends_end_of_stream_to_every_subscriber() -> None:
+    bus = EventBus()
+    bus.bind_loop(asyncio.get_running_loop())
+    q1 = bus.subscribe()
+    q2 = bus.subscribe()
+    bus.close()
+
+    assert await asyncio.wait_for(q1.get(), timeout=1.0) is None
+    assert await asyncio.wait_for(q2.get(), timeout=1.0) is None

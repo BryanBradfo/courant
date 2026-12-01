@@ -128,6 +128,8 @@ def create_app(service: ReminderService, bus: EventBus | None = None) -> FastAPI
                         # keepalive comment, ignored by browsers
                         yield b": keepalive\n\n"
                         continue
+                    if event is None:  # bus closed: the server is shutting down
+                        break
                     payload = json.dumps(event)
                     yield f"data: {payload}\n\n".encode()
             finally:
