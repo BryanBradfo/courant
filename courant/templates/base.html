@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Courant{% endblock %}</title>
-  <link rel="icon" type="image/x-icon" href="/static/favicon.ico" sizes="any">
+  <link rel="icon" type="image/x-icon" href="/static/favicon.ico?v=2" sizes="any">
 
   <!-- Tailwind for utility classes still in use elsewhere -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -75,7 +75,7 @@
   </div>
 
   <nav class="cozy-nav">
-    <a href="/" class="brand">Courant</a>
+    <a href="/" class="brand"><img src="/static/logo.png" alt="" class="brand-mark" width="36" height="36">Courant</a>
     <div class="flex gap-6 text-sm">
       <a href="/">Dashboard</a>
       <a href="/reminders">Reminders</a>

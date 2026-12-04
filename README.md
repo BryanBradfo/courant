@@ -1,9 +1,9 @@
-# 💧 Courant - Cozy reminders for developers
+# 🌊 Courant - Cozy reminders for developers
 
 <p align="center">
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BryanBradfo/courant/main/docs/assets/courant_dark.png">
-        <img src="https://raw.githubusercontent.com/BryanBradfo/courant/main/docs/assets/courant_light.png" alt="Courant" width="500">
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BryanBradfo/courant/main/docs/assets/courant_wave_dark.png">
+        <img src="https://raw.githubusercontent.com/BryanBradfo/courant/main/docs/assets/courant_wave_light.png" alt="Courant" width="260">
     </picture>
 </p>
 
